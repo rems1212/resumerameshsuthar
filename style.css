@@ -1,0 +1,490 @@
+/* Google Fonts for clean typography */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap');
+
+body {
+    font-family: 'Roboto', sans-serif;
+    color: #000;
+    background-color: #f4f4f4;
+    line-height: 1.5;
+}
+
+/* Header Styling */
+.header-section {
+    background-color: #000;
+    color: #fff;
+    padding: 40px 0;
+}
+
+.name-title {
+    font-weight: 700;
+    font-size: 2.5rem;
+    margin-bottom: 5px;
+}
+
+.role-title {
+    font-size: 1.2rem;
+    font-weight: 400;
+    margin-bottom: 0;
+}
+
+.role-primary,
+.role-secondary {
+    display: block;
+}
+
+.role-primary {
+    font-size: 1.25rem;
+    font-weight: 700;
+}
+
+.role-secondary {
+    margin-top: 4px;
+    font-size: 0.95rem;
+}
+
+.contact-info p {
+    margin-bottom: 8px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: flex-start;
+}
+
+.contact-info a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+.contact-info i {
+    width: 20px;
+    margin-top: 4px;
+    margin-right: 8px;
+}
+
+/* Main Content Styling */
+.main-content {
+    max-width: 1080px;
+    padding: 26px 30px 10px;
+    border: 1px solid #d1d1d1;
+    border-top: 3px solid #222;
+    border-bottom: 3px solid #222;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.section {
+    margin-bottom: 22px;
+    padding: 13px 17px 11px;
+    border: 1px solid #d7d7d7;
+    background-color: #fff;
+}
+
+.section-title {
+    padding-bottom: 9px;
+    border-bottom: 1px solid #d7d7d7;
+    color: #111;
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 12px;
+    display: flex;
+    align-items: center;
+}
+
+.section-title i {
+    margin-right: 10px;
+    color: #111;
+    font-size: 1.1rem;
+}
+
+/* Profile */
+.profile-text {
+    font-size: 0.95rem;
+    line-height: 1.65;
+    text-align: justify;
+}
+
+/* Education & Experience Items */
+.timeline-list {
+    margin-left: 7px;
+    border-left: 1px solid #c9c9c9;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 18px;
+    padding-left: 18px;
+}
+
+.timeline-item:last-child {
+    margin-bottom: 0;
+}
+
+.timeline-item::before {
+    position: absolute;
+    top: 6px;
+    left: -5px;
+    width: 9px;
+    height: 9px;
+    border: 1px solid #fff;
+    border-radius: 50%;
+    background-color: #222;
+    box-shadow: 0 0 0 1px #222;
+    content: "";
+}
+
+.resume-item-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+}
+
+.item-title {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 2px;
+}
+
+.item-subtitle {
+    font-size: 0.95rem;
+    margin-bottom: 2px;
+}
+
+.item-date {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+.item-detail {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 0;
+}
+
+.small-icon {
+    font-size: 0.75rem;
+    margin-left: 5px;
+    color: #555;
+}
+
+/* Skills */
+.skills-heading {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+}
+
+.skill-group {
+    margin-bottom: 15px;
+}
+
+.skill-group > strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.skill-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}
+
+.skill-badges span {
+    padding: 4px 9px;
+    border: 1px solid #d6d6d6;
+    border-radius: 3px;
+    color: #292929;
+    background-color: #f6f6f6;
+    font-size: 0.85rem;
+}
+
+.non-technical-skills {
+    padding-left: 20px;
+    margin-bottom: 0;
+}
+
+.non-technical-skills li {
+    margin-bottom: 8px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #ededed;
+    font-size: 0.95rem;
+}
+
+.skills-heading {
+    padding-bottom: 7px;
+    border-bottom: 1px solid #d7d7d7;
+    color: #111;
+}
+
+.section p {
+    font-size: 0.95rem;
+    margin-bottom: 8px;
+}
+
+/* Projects */
+.project-list {
+    padding-left: 20px;
+}
+
+.project-list li {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 0;
+    padding: 8px 4px;
+    border-bottom: 1px solid #e3e3e3;
+    text-align: justify;
+}
+
+.project-list li:last-child {
+    border-bottom: 0;
+}
+
+.resume-footer {
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 18px 30px 22px;
+    border: 1px solid #d1d1d1;
+    border-top: 0;
+    background-color: #fff;
+    text-align: center;
+}
+
+.resume-actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+}
+
+.resume-action {
+    display: inline-flex;
+    min-width: 170px;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    padding: 10px 20px;
+    border: 1px solid #222;
+    border-radius: 999px;
+    color: #fff;
+    background: #222;
+    font: inherit;
+    font-size: 0.92rem;
+    font-weight: 600;
+    line-height: 1.4;
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.2s ease, background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.resume-action i {
+    font-size: 1rem;
+}
+
+.resume-action:hover,
+.resume-action:focus-visible {
+    border-color: #444;
+    color: #fff;
+    background: #444;
+}
+
+.resume-action-secondary {
+    color: #222;
+    background: #fff;
+}
+
+.resume-action-secondary:hover,
+.resume-action-secondary:focus-visible {
+    border-color: #222;
+    color: #000;
+    background: #f0f0f0;
+}
+
+.download-note {
+    margin: 10px 0 0;
+    color: #666;
+    font-size: 0.8rem;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+    .header-section {
+        padding: 30px 15px;
+    }
+
+    .name-title {
+        font-size: 2rem;
+    }
+
+    .role-title {
+        font-size: 1rem;
+    }
+
+    .role-primary {
+        font-size: 1.1rem;
+    }
+
+    .main-content {
+        padding: 18px 13px 8px;
+    }
+
+    .section {
+        margin-bottom: 15px;
+        padding: 11px 11px 8px;
+    }
+
+    .section-title {
+        font-size: 1.15rem;
+    }
+
+    .resume-footer {
+        padding: 12px 13px 22px;
+    }
+
+    .resume-actions {
+        gap: 10px;
+    }
+
+    .resume-action {
+        min-width: 0;
+        width: min(100%, 280px);
+    }
+    
+    .item-date {
+        font-size: 0.9rem;
+    }
+    
+    .profile-text, .project-list li {
+        text-align: left;
+    }
+}
+
+@media print {
+    @page {
+        size: A4;
+        margin: 10mm;
+    }
+
+    html,
+    body {
+        width: auto;
+        margin: 0;
+        padding: 0;
+        background: #fff;
+    }
+
+    body,
+    .header-section,
+    .main-content,
+    .section,
+    .skill-badges span {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+    }
+
+    body {
+        font-size: 10.5pt;
+        line-height: 1.35;
+    }
+
+    .header-section {
+        padding: 20px 0 14px;
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .header-section .container,
+    .main-content.container {
+        width: 100%;
+        max-width: none;
+    }
+
+    .main-content {
+        margin: 0;
+        padding: 7px 12px 4px;
+        border: 1px solid #d1d1d1;
+        border-top: 3px solid #222;
+        border-bottom: 3px solid #222;
+        box-shadow: none;
+    }
+
+    .section {
+        margin-bottom: 5px;
+        padding: 6px 9px 5px;
+        break-inside: auto;
+        page-break-inside: auto;
+    }
+
+    .section-title {
+        margin-bottom: 7px;
+        padding-bottom: 5px;
+        break-after: avoid;
+        page-break-after: avoid;
+    }
+
+    .timeline-item,
+    .skill-group {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
+
+    .timeline-item {
+        margin-bottom: 7px;
+    }
+
+    .project-list {
+        margin-bottom: 4px;
+        padding-left: 18px;
+    }
+
+    .project-list li {
+        padding: 2px 2px;
+        break-inside: auto;
+        page-break-inside: auto;
+        orphans: 3;
+        widows: 3;
+    }
+
+    .skills-heading,
+    .item-detail,
+    .item-subtitle,
+    .item-date {
+        break-after: avoid;
+        break-inside: avoid;
+        page-break-after: avoid;
+        page-break-inside: avoid;
+        orphans: 3;
+        widows: 3;
+    }
+
+    .skills-heading {
+        margin-top: 5px !important;
+        margin-bottom: 3px;
+    }
+
+    .project-entry {
+        break-inside: auto;
+        page-break-inside: auto;
+    }
+
+    .section p {
+        margin-bottom: 4px;
+        orphans: 3;
+        widows: 3;
+    }
+
+    .section,
+    .timeline-item {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+    }
+
+    .resume-footer {
+        display: none;
+    }
+}
